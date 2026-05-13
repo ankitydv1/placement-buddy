@@ -1,86 +1,50 @@
-# 🚀 PlacementBuddy – AI-Powered Resume Analysis & Job Match Platform
+#PLACEMET BUDDY
 
-PlacementBuddy is an **AI-driven career assistant** that helps students and job seekers improve their resumes, analyze strengths, get ATS scores, and match resumes with job descriptions — all through a clean and modern interface.
+#OVERVIEW
+-Placement Buddy is an AI-powered resume evaluation and placement assistance web application designed to help candidates analyze their resumes and improve their    job readiness. The system processes resumes, extracts structured data, evaluates skills, and provides AI-driven feedback along with job match percentage.
 
-This project consists of:
+#FEATURES
+-Resume upload and processing (PDF support)
+-Automated text extraction from resumes
+-Structured parsing of candidate information
+-Skill extraction using NLP techniques
+-Matching skills with job descriptions
+-AI-powered resume analysis and feedback
+-Job match percentage calculation
+-Secure user authentication system
+-Tech Stack
+-Python
+-FastAPI
+-MongoDB
+-GPT-4o (OpenAI API)
+-spaCy
+-pdfplumber
+-Regex
+-JWT Authentication
+-System Architecture
 
-- ✨ **Next.js 14 (App Router) Frontend**
-- ⚡ **FastAPI Backend**
-- 🤖 **AI Resume Analysis using OpenAI**
-- 📄 **Cloudinary Resume Upload**
-- 🧠 **ATS Score Calculation**
-- 🎯 **Job Description Match**
-- 🔒 **JWT Authentication**
-- 📚 **MongoDB + Beanie ODM**
+#The application follows an end-to-end pipeline:
+-Resume Upload
+-PDF Text Extraction using pdfplumber
+-Data Preprocessing and Cleaning
+-Structured Information Parsing
+-Skill Extraction using spaCy and Regex
+-Database Storage in MongoDB
+-Job Role Matching Logic
+-GPT-4o-based Resume Analysis
+-Generation of Feedback and Match Score
+-API Response Delivery
+-Key Functionalities
+-Resume Processing
+-Handles uploaded resumes and extracts raw text from PDF files for further analysis.
 
----
+#Skill Extraction Engine
+-Uses NLP techniques (spaCy) and pattern matching (Regex) to identify technical and soft skills from resumes.
+-AI-Based Analysis
+-Integrates GPT-4o to generate intelligent feedback on resume quality, structure, and improvement areas.
+-Job Matching System
+-Compares extracted skills with job descriptions to calculate a match percentage.
+-Authentication System
 
-## ⭐ Features
-
-### 📤 Resume Upload
-- Upload PDF/DOCX resumes
-- Stored securely on Cloudinary
-- Auto-extract text and metadata
-- Live preview using iframe viewer
-
-### 🧠 AI Resume Analysis
-- Uses OpenAI to analyze:
-  - Resume quality  
-  - Missing improvements  
-  - Skill insights  
-  - Top weaknesses & suggestions  
-- Analysis is saved → reused instantly next time
-
-### 🔍 ATS Score System
-Automatic checks for:
-- Missing sections  
-- Email/phone detection  
-- Resume length  
-- Skill coverage  
-- Structure & formatting issues  
-
-### 🎯 Job Description Match
-- Paste a job description
-- AI compares resume with JD
-- Provides:
-  - Match percentage  
-  - Missing skills  
-  - Matching skills  
-  - Suggested improvements  
-
-### 🔐 Authentication
-- Secure JWT login system
-- Protected API routes
-- Frontend protected pages
-
-### 📊 Dashboard
-Includes:
-- Resume preview  
-- “Analyze Resume” / “View Analysis” button  
-- JD Match input  
-- Match results + skill gap  
-
----
-
-## 🏗 Tech Stack
-
-### **Frontend**
-- Next.js 14 (App Router)
-- TypeScript
-- TailwindCSS
-- Axios
-- LocalStorage auth
-- Cloudinary PDF viewer
-- Vercel (recommended)
-
-### **Backend**
-- FastAPI (Python)
-- MongoDB + Beanie ODM
-- OpenAI API
-- Cloudinary SDK
-- pdfplumber + docx parser
-- JWT (Jose)
-- Uvicorn
-
----
+#Implements JWT-based authentication for secure user login and session management.
 
